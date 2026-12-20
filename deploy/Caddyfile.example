@@ -1,0 +1,11 @@
+jwkang.me {
+    root * /var/www/jwkang
+    file_server
+    encode gzip
+}
+
+bi.jwkang.me {
+    reverse_proxy 127.0.0.1:25137 {
+        flush_interval -1
+    }
+}
